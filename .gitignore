@@ -1,0 +1,18 @@
+
+# Virtual environment
+venv/
+advanced_rag/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Generated FAISS database
+vectorstore/faiss_index/
+
+# IDE settings
+.vscode/
